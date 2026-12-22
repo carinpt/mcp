@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "pt.carin/mcp",
+  "title": "CarIn.pt — used cars in Portugal and import from Germany",
+  "description": "Used cars for sale in Portugal, cost of importing a car from Germany, motorcycle stats",
+  "version": "1.0.0",
+  "websiteUrl": "https://carin.pt/dados-e-api/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://carin.pt/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "carin-mcp",
+      "version": "1.0.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "repository": {
+    "url": "https://gitlab.com/carin-pt/mcp",
+    "source": "gitlab"
+  }
+}

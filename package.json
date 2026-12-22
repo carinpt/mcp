@@ -1,0 +1,41 @@
+{
+  "name": "carin-mcp",
+  "version": "1.0.0",
+  "description": "MCP stdio bridge to CarIn.pt: used cars for sale in Portugal, cost of importing a car from Germany, motorcycles per municipality.",
+  "mcpName": "pt.carin/mcp",
+  "bin": {
+    "carin-mcp": "bin/carin-mcp.js"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "portugal",
+    "used-cars",
+    "car-import",
+    "germany",
+    "isv",
+    "open-data"
+  ],
+  "homepage": "https://carin.pt/dados-e-api/",
+  "author": "CarIn.pt <info@carin.pt> (https://carin.pt)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://gitlab.com/carin-pt/mcp.git"
+  },
+  "bugs": {
+    "url": "https://gitlab.com/carin-pt/mcp/-/issues"
+  }
+}
