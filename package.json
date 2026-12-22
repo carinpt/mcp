@@ -1,6 +1,6 @@
 {
   "name": "carin-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP stdio bridge to CarIn.pt: used cars for sale in Portugal, cost of importing a car from Germany, motorcycles per municipality.",
   "mcpName": "pt.carin/mcp",
   "bin": {

@@ -3,7 +3,7 @@
   "name": "pt.carin/mcp",
   "title": "CarIn.pt — used cars in Portugal and import from Germany",
   "description": "Used cars for sale in Portugal, cost of importing a car from Germany, motorcycle stats",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://carin.pt/dados-e-api/",
   "remotes": [
     {
@@ -16,7 +16,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "carin-mcp",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
